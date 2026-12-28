@@ -31,6 +31,9 @@ export default function Hero() {
         </p>
 
         <div className="hero-links">
+          <a href="/CV_Wiem_Chaabani.pdf" target="_blank" rel="noreferrer" className="btn btn-primary">
+            📄 Mon CV
+          </a>
           <a href="https://www.linkedin.com/in/chaabani-wiem" target="_blank" rel="noreferrer" className="btn btn-primary">
             💼 LinkedIn
           </a>
