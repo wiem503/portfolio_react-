@@ -51,7 +51,21 @@ export default function Projects() {
               </div>
 
               <div className="project-body">
-                <div className="project-title">{p.title}</div>
+                <div className="project-title">
+                  {p.video ? (
+                    <a
+                      href={p.video}
+                      target="_blank"
+                      rel="noreferrer"
+                      style={{ color: "inherit" }}
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {p.title} ▶
+                    </a>
+                  ) : (
+                    p.title
+                  )}
+                </div>
                 <div className="project-desc">{p.desc}</div>
 
                 <div className="project-techs">

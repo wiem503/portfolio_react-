@@ -21,7 +21,8 @@ export const PROJECTS = [
     fullDesc: "Réseau segmenté avec pfSense (filtrage, journalisation, DMZ), Keycloak avec MFA, 4 rôles (médecin, infirmier, réception, administrateur) et protection anti force brute. OSSEC détecte les échecs de connexion Keycloak (règle personnalisée, niveau 7) lors d'une attaque simulée. Supervision de la VM Ubuntu avec Prometheus et Grafana.",
     techs: ["pfSense", "Keycloak", "OSSEC", "Prometheus", "Grafana"],
     skills: ["Détection d'attaques", "Segmentation réseau", "Gestion des identités", "Supervision"],
-    github: null,
+    video: "/videos/smart-hospital-soc.mp4",
+    github: "https://github.com/wiem503/Smart-Hospital-SOC",
     drive: null,
   },
   {
