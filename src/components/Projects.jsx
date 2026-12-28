@@ -6,6 +6,7 @@ import { PROJECTS } from "../data";
 
 const FILTERS = [
   { key: "all",     label: "Tous" },
+  { key: "security", label: "🛡️ Cybersécurité" },
   { key: "ia",      label: "🤖 IA" },
   { key: "web",     label: "🌐 Web" },
   { key: "iot",     label: "📡 IoT" },
@@ -24,7 +25,7 @@ export default function Projects() {
         <p className="section-label">Réalisations</p>
         <h2 className="section-title">Projets</h2>
         <p className="section-desc">
-          Des projets concrets alliant IA, développement web, IoT et supervision réseau.
+          Des projets en cybersécurité, réseaux, IA, développement web et IoT.
         </p>
 
         {/* Filter bar */}

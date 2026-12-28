@@ -4,7 +4,7 @@ export default function Education() {
   return (
     <section id="education" className="section">
       <p className="section-label">Parcours</p>
-      <h2 className="section-title">Formation</h2>
+      <h2 className="section-title">Formation et expériences</h2>
 
       <div className="timeline">
         {EDUCATION.map((e) => (

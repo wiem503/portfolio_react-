@@ -17,7 +17,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-badge">
-          <span className="pulse">●</span> Disponible pour un stage d'été 2026
+          <span className="pulse">●</span> Disponible pour un stage en cybersécurité
         </div>
 
         <h1>
@@ -26,8 +26,8 @@ export default function Hero() {
         </h1>
 
         <p className="hero-sub">
-          1ère année Cycle Ingénieur Informatique · ESPRIM Monastir<br />
-          Passionnée par le Développement Web &amp; l'Intelligence Artificielle
+          Élève ingénieure Cloud &amp; Cybersécurité · ESPRIM<br />
+          Sécurité réseau, gestion des identités et supervision
         </p>
 
         <div className="hero-links">

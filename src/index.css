@@ -213,6 +213,7 @@ h1 {
 .project-emoji { font-size: 36px; line-height: 1; }
 
 .cat-badge { font-size: 10px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 100px; }
+.cat-security { background: rgba(0,212,170,0.1); color: var(--accent2); }
 .cat-ia      { background: var(--tag-bg); color: var(--accent); }
 .cat-iot     { background: rgba(0,212,170,0.1); color: var(--accent2); }
 .cat-web     { background: rgba(255,107,107,0.1); color: var(--accent3); }

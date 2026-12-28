@@ -7,7 +7,7 @@ export default function Skills() {
       <p className="section-label">Expertise</p>
       <h2 className="section-title">Compétences</h2>
       <p className="section-desc">
-        Un éventail de technologies couvrant l'IA, le développement web, l'IoT et les réseaux.
+        Cybersécurité, gestion des identités, réseaux, cloud et développement.
       </p>
 
       <div className="skills-grid">

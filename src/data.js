@@ -1,45 +1,77 @@
 export const DRIVE_LINK = "https://drive.google.com/drive/folders/1Jf7ruuMJGlnWGHtXg_fJX1FdgD4pS4b9";
 
 export const SKILLS = [
-  {
-    icon: "🤖",
-    cat: "Intelligence Artificielle",
-    tags: ["Python", "TensorFlow", "Scikit-learn", "CNN", "RandomForest", "NLP", "Streamlit"],
-    color: "purple",
-  },
-  {
-    icon: "🌐",
-    cat: "Développement Web",
-    tags: ["React", "Flask", "Symfony", "HTML/CSS", "JavaScript", "PHP"],
-    color: "green",
-  },
-  {
-    icon: "📡",
-    cat: "IoT & Systèmes Embarqués",
-    tags: ["ESP32", "ESP8266", "Arduino", "MQTT", "Blynk", "Ubidots", "Raspberry Pi"],
-    color: "red",
-  },
-  {
-    icon: "🖥️",
-    cat: "Desktop & Base de Données",
-    tags: ["C#", "JavaFX", "Java", ".NET", "SQL Server", "MySQL"],
-    color: "yellow",
-  },
-  {
-    icon: "🔌",
-    cat: "Réseaux & Supervision",
-    tags: ["TCP/IP", "Cisco", "Cacti", "DHCP/DNS", "VPN", "Active Directory"],
-    color: "green",
-  },
-  {
-    icon: "🛠️",
-    cat: "Outils & DevOps",
-    tags: ["Git", "GitHub", "Visual Studio", "Linux", "Windows"],
-    color: "purple",
-  },
+  { icon: "🛡️", cat: "Sécurité & Détection", tags: ["pfSense", "OSSEC", "Analyse des journaux", "Sysmon", "ClamAV", "OpenVPN", "Chiffrement AES"], color: "red" },
+  { icon: "🔑", cat: "Identités & Accès", tags: ["Keycloak", "Active Directory", "Kerberos", "GPO", "SSO", "OpenID Connect", "JWT", "RBAC", "MFA"], color: "purple" },
+  { icon: "🔌", cat: "Réseaux", tags: ["TCP/IP", "VLAN", "DHCP", "DNS", "VPN", "NTP", "SMTP", "Cisco (routage & commutation)"], color: "green" },
+  { icon: "☁️", cat: "Systèmes & Cloud", tags: ["Linux (Ubuntu)", "Windows Server 2016", "VMware ESXi", "Docker", "Azure", "Kubernetes (bases)"], color: "yellow" },
+  { icon: "📈", cat: "Supervision", tags: ["Prometheus", "Grafana", "Cacti", "GLPI"], color: "green" },
+  { icon: "💻", cat: "Développement", tags: ["Python", "Flask", "C#", ".NET", "JavaScript", "React", "React Native", "PowerShell", "Bash", "Git"], color: "purple" },
+  { icon: "🤖", cat: "Intelligence Artificielle", tags: ["TensorFlow", "Scikit-learn", "CNN", "RandomForest", "NLP", "Streamlit"], color: "purple" },
+  { icon: "📡", cat: "IoT & Systèmes Embarqués", tags: ["ESP32", "ESP8266", "Arduino", "MQTT", "Blynk", "Ubidots", "Raspberry Pi"], color: "red" },
 ];
 
 export const PROJECTS = [
+  {
+    emoji: "🏥",
+    title: "Smart Hospital SOC",
+    cat: "security",
+    catLabel: "Cybersécurité",
+    desc: "Laboratoire de cybersécurité d'un hôpital simulé : réseau segmenté, IAM, détection et supervision.",
+    fullDesc: "Réseau segmenté avec pfSense (filtrage, journalisation, DMZ), Keycloak avec MFA, 4 rôles (médecin, infirmier, réception, administrateur) et protection anti force brute. OSSEC détecte les échecs de connexion Keycloak (règle personnalisée, niveau 7) lors d'une attaque simulée. Supervision de la VM Ubuntu avec Prometheus et Grafana.",
+    techs: ["pfSense", "Keycloak", "OSSEC", "Prometheus", "Grafana"],
+    skills: ["Détection d'attaques", "Segmentation réseau", "Gestion des identités", "Supervision"],
+    github: null,
+    drive: null,
+  },
+  {
+    emoji: "🔑",
+    title: "SSO & MFA avec Keycloak",
+    cat: "security",
+    catLabel: "Cybersécurité",
+    desc: "SSO, MFA et API Flask protégée par JWT.",
+    fullDesc: "Projet ESPRIM 2026/2027 : SSO et MFA avec Keycloak, rôles et groupes (OpenID Connect, Docker), API Flask protégée par JWT.",
+    techs: ["Keycloak", "OpenID Connect", "Docker", "Flask", "JWT"],
+    skills: ["SSO", "MFA", "Gestion des rôles", "Sécurisation d'API"],
+    github: null,
+    drive: null,
+  },
+  {
+    emoji: "🗂️",
+    title: "Active Directory sécurisé",
+    cat: "security",
+    catLabel: "Cybersécurité",
+    desc: "Domaine Windows Server 2016 avec DNS, GPO et Kerberos renforcé.",
+    fullDesc: "Projet ESPRIM 2026/2027 : domaine Windows Server 2016 (DNS, GPO), Kerberos sécurisé avec AES, DES et RC4 désactivés.",
+    techs: ["Windows Server 2016", "Active Directory", "DNS", "GPO", "Kerberos"],
+    skills: ["Administration de domaine", "Durcissement Kerberos", "Stratégies de groupe"],
+    github: null,
+    drive: null,
+  },
+  {
+    emoji: "🖧",
+    title: "Infrastructure virtuelle sécurisée",
+    cat: "security",
+    catLabel: "Cybersécurité",
+    desc: "VLAN, pare-feu, VPN, stockage chiffré et supervision.",
+    fullDesc: "Infrastructure virtuelle avec VLAN, pfSense, OpenVPN, TrueNAS chiffré, Sysmon, Prometheus et ClamAV.",
+    techs: ["VLAN", "pfSense", "OpenVPN", "TrueNAS", "Sysmon", "Prometheus", "ClamAV"],
+    skills: ["Segmentation", "VPN", "Chiffrement", "Journalisation"],
+    github: null,
+    drive: null,
+  },
+  {
+    emoji: "☁️",
+    title: "VM Linux sur Azure",
+    cat: "security",
+    catLabel: "Cybersécurité",
+    desc: "Serveur Nginx avec accès SSH et HTTP limités à une seule adresse IP.",
+    fullDesc: "Projet 2026 : VM Linux sur Azure hébergeant un serveur Nginx, avec accès SSH et HTTP limités à une seule adresse IP.",
+    techs: ["Azure", "Linux", "Nginx", "SSH"],
+    skills: ["Cloud", "Filtrage des accès"],
+    github: null,
+    drive: null,
+  },
   {
     emoji: "🧠",
     title: "Prédiction du Diabète",
@@ -199,11 +231,9 @@ export const PROJECTS = [
 ];
 
 export const EDUCATION = [
-  {
-    date: "Sept 2024 — Présent",
-    title: "1ère Année Cycle Ingénieur — Informatique",
-    sub: "École Supérieure Privée d'Ingénieurs de Monastir (ESPRIM) · Monastir, Tunisie",
-  },
+  { date: "Oct 2025 — Présent", title: "2ème Année Cycle Ingénieur — Cloud & Cybersécurité", sub: "ESPRIM" },
+  { date: "Août — Sept 2026", title: "Stage — Infrastructure réseau, datacenter & big data", sub: "Hôpital Régional de Metlaoui · Architecture réseau (VLAN, sécurité, haute disponibilité), virtualisation, MapReduce et Spark (Hadoop)" },
+  { date: "Juin — Août 2026", title: "Stage — Développeuse mobile full-stack", sub: "3LM Solutions · Application React Native intégrée au CRM, API REST .NET avec JWT, contrôle d'accès et masquage des données sensibles" },
   {
     date: "Fév — Juin 2022",
     title: "Stage PFE — Technicienne IoT",
@@ -219,4 +249,6 @@ export const EDUCATION = [
     title: "Licence TIC — Spécialité IoT et Réseau",
     sub: "Institut Supérieur d'Informatique et de Mathématique de Monastir",
   },
+  { date: "Certifications", title: "Cisco CCNA 1 & 2 · Linux Foundation LFS158", sub: "Networking Academy · Introduction to Kubernetes" },
+  { date: "Langues", title: "Arabe, français, anglais", sub: "Arabe : langue maternelle" },
 ];

@@ -11,7 +11,7 @@ export default function Contact() {
       <p className="section-label">Me Contacter</p>
       <h2 className="section-title">Contact</h2>
       <p className="section-desc">
-        Je suis à la recherche d'un stage d'été en développement Web ou IA.
+        Je suis à la recherche d'un stage en cybersécurité, idéalement au sein d'un SOC.
         N'hésitez pas à me contacter !
       </p>
 
